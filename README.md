@@ -1,16 +1,32 @@
-## Hi there 👋
+# 👋 Merhaba, Ben Miraç!
 
-<!--
-**miracsevderoglu/Miracsevderoglu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Bilgisayar Programcılığı Öğrencisiyim.
 
-Here are some ideas to get you started:
+Yazılım dünyasını keşfetmeyi, yeni bilgiler öğrenmeyi ve kendimi geliştirmeyi seviyorum.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🙋 Hakkımda
+
+- 🎓 Bilgisayar Programcılığı okuyorum.
+- 💻 Programlama öğreniyorum.
+- 🌱 Yeni teknolojileri keşfediyorum.
+- 🚀 Yazılım alanında ilerlemeyi hedefliyorum.
+
+## 🎯 Hedeflerim
+
+- 📚 Yeni programlama dilleri öğrenmek.
+- 💡 Kendi projelerimi geliştirmek.
+- 🌐 Web geliştirme alanında ilerlemek.
+- 🏆 Başarılı bir yazılım geliştiricisi olmak.
+
+## 📌 Şu An Ne Yapıyorum?
+
+- 🔍 Yazılım bilgilerimi geliştiriyorum.
+- 📖 Yeni konular öğreniyorum.
+- 💻 C++ programlama dilini öğreniyorum.
+- 🛠️ İlk projelerimi hazırlamaya çalışıyorum.
+
+---
+
+⭐ Profilime hoş geldin!
